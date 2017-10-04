@@ -17,10 +17,10 @@
     "jquery-notification"
   ],
   "authors": [
-    "Kamran Ahmed"
+    "galaxyb-dark"
   ],
   "license": "MIT",
-  "homepage": "http://kamranahmed.info/toast",
+  "homepage": "https://github.com/galaxyb-dark/jquery-toast-plugin",
   "ignore": [
     "**/.*",
     "node_modules",
